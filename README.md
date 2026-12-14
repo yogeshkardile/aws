@@ -18,6 +18,7 @@ Learn how to create an EC2 instance, connect using SSH, deploy Python applicatio
 Learn about VPC fundamentals, CIDR blocks, subnets, public and private networking, Internet Gateway, NAT Gateway, route tables, Security Groups, Network ACLs, and VPC Flow Logs.
 
 [Open VPC Theory](vpc_notes.ipynb)
+  
 ---
 
 **More AWS topics will be added as I continue learning.**
