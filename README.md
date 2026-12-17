@@ -18,6 +18,11 @@ Learn how to create an EC2 instance, connect using SSH, deploy Python applicatio
 Learn about VPC fundamentals, CIDR blocks, subnets, public and private networking, Internet Gateway, NAT Gateway, route tables, Security Groups, Network ACLs, and VPC Flow Logs.
 
 [Open VPC Theory](vpc_notes.ipynb)
+
+### 4. AWS Security Groups and Network ACLs
+Learn how traffic is filtered inside a VPC: Security Groups at the instance level, Network ACLs at the subnet level, inbound and outbound rules, allow vs deny, NACL rule ordering, and how both layers combine. Includes a hands-on demo with a Python HTTP server on port 8000.
+
+[Open Security Group and NACL Notes](aws_security_group_nacl.ipynb)
   
 ---
 
